@@ -1,0 +1,10 @@
+@"
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.venv/
+venv/
+staticfiles/
+media/
+"@ | Set-Content .gitignoregit check-ignore -v db.sqlite3
