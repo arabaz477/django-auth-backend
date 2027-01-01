@@ -28,7 +28,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = os.environ.get("SECRET_KEY")
 
 # SECURITY WARNING: don't run with debug turned on in production!
-SECRET_KEY = "6g4&^8w8e!3lsu38ylnr5xb##rj5!cf)w6w0zdsqf_w%ecn_di"
+SECRET_KEY ="6dcenvm)g2_+v)o*gd-mk1(#h&3nv-3hc8*d+ct3$1o+c)niuc"
 DEBUG = False
 ALLOWED_HOSTS = [
     "django-auth-backend-production-ecfa1371.up.railway.app",
