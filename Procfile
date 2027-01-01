@@ -1,0 +1,1 @@
+web: gunicorn surfing.wsgi:application
