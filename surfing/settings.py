@@ -138,7 +138,7 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
-    "https://react-auth-frontend-cmlz3x5d8-arabazs-projects.vercel.app",
+    "https://react-auth-frontend-fawn.vercel.app",
 ]
 
 REST_FRAMEWORK = {
