@@ -147,5 +147,6 @@ REST_FRAMEWORK = {
 }
 
 CORS_ALLOWED_ORIGINS = [
+    "https://react-auth-frontend-fawn.vercel.app",
     "https://react-auth-frontend-mu0pdp4qz-arabazs-projects.vercel.app",
 ]
